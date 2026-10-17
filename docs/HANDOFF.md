@@ -4,7 +4,9 @@
 
 The owner requested a free Vercel deployment. Added an allowlisted static build, a Vercel Web Request/Response API adapter using the shared catalogue/pricing module, security headers and API rewrites. Both jar images are preserved. `npm run build` and all five API/commerce tests pass. The connected Vercel account reports Hobby, with no active trial. No paid features are enabled.
 
-The connector returned 403 forbidden for project creation in Potential-98. The documented CLI fallback was installed/run; it is signed out. An official device-login flow is waiting for the owner. No hosted deployment or URL is confirmed yet. After authentication, verify the CLI identity and the same team, create/link desertcow, deploy the exact committed source and test the public homepage, assets, catalogue, delivery and checkout preview before marking deployed. Do not enable live orders or payments.
+Deployment succeeded after the owner completed CLI sign-in. Live preview: https://desertcow.vercel.app. Vercel team Potential-98 was verified Hobby through the CLI API. Project ID prj_r7HNo0HIUYyy2V7L6kPRPQDamlOn; deployment dpl_wuUtazDS2eEDqrYbSPFDFJmxmj5B; deployed source commit 21cf357. Vercel reported READY and plan-default basic build resources. No upgrade, trial, paid add-on or custom-domain purchase was enabled.
+
+Hosted verification passed: public homepage, both jar images, CSS/JS, three-product catalogue, Jaipur delivery lookup, unpublished batch 404 and server-priced ₹1,099 checkout preview. Browser checkout also completed successfully. Live orders/payments remain disabled. The stable URL works without a local server. Git auto-deployment is not connected; future updates currently require an explicit CLI deployment after tests.
 
 ## Current approved direction — version 0.4.0
 
