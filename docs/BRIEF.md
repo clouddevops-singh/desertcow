@@ -14,11 +14,11 @@ The owner intends a report for every production batch and every group of 100 jar
 
 ## Brand
 
-Name: DesertCow. Website copy uses the one-word brand; the supplied packaging concept uses the spaced wordmark 'Desert Cow'. Preserve that concept for this first iteration and resolve final artwork before print.
+Name: DesertCow. Use the one-word name on the jar and website.
 
 English and Hindi, with restrained Rajasthani expressions. Native review of Hindi/Rajasthani copy is required. Warm, clean, authentic, trustworthy and rooted in Rajasthan.
 
-The owner explicitly chose terracotta jars and the supplied Desert Cow concept: cow illustration, sandstone setting, cloth cover, jute tie and hangtag. They subsequently authorized a rounded glass-jar design in supporting sections to show diversity. Terracotta remains the main direction; glass is an alternative concept, not a confirmed additional SKU. Use original DesertCow branding rather than the reference competitor's logo or name. Concept visuals do not establish the actual production jar or food-contact suitability.
+Latest owner direction: use only imagery closely following the supplied rounded glass jar reference, replacing Native Milk with DesertCow. Keep the short oval jar shape, brown lid, cloth collar/tie and simple black direct printing. This supersedes terracotta and the earlier generated scenic/labelled glass designs. No new SKU is implied. Do not carry over unverified breed or certification claims from the reference. Concept visuals do not establish production specifications or actual product photography.
 
 ## Deliverables
 

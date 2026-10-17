@@ -2,21 +2,21 @@
 const $ = selector => document.querySelector(selector);
 const english = Object.fromEntries([...document.querySelectorAll('[data-i18n]')].map(el => [el.dataset.i18n, el.innerText]));
 const hindi = {
-  packagingEyebrow: 'DESERTCOW जार की नई झलक', packagingTitle: 'दो रूप। वही अपनापन।', packagingIntro: 'माटी से जुड़ा टेराकोटा, साथ में कांच के जार की एक झलक।\nराजस्थान से प्रेरित हमारी पहचान के दो रूप।', terracottaTitle: 'माटी का अपनापन', terracottaCopy: 'टेराकोटा, प्राकृतिक कपड़ा और जूट की डोरी। घर के रंगों से प्रेरित हमारी मुख्य पैकेजिंग दिशा।', terracottaStatus: 'मुख्य पैकेजिंग अवधारणा', glassTitle: 'सुनहरी झलक', glassCopy: 'गोल कांच के जार से झलकता घी का सुनहरा रंग, DesertCow के उसी माटी से जुड़े अंदाज़ में।', glassStatus: 'वैकल्पिक पैकेजिंग की झलक', packagingNote: 'दोनों चित्र पैकेजिंग की अवधारणाएं हैं। हर आकार का अंतिम जार, सामग्री और सील लॉन्च से पहले तय होंगे।',
+  packagingEyebrow: 'DESERTCOW का जार', packagingTitle: 'पहचाना जार। अपनी कहानी।', packagingIntro: 'गोल कांच। सुनहरा घी। सादा काला प्रिंट।\nआपका चुना जार, DesertCow की पहचान के साथ।', referenceEyebrow: 'सादा, अपना और अपनापन लिए', referenceTitle: 'सुनहरे रंग को झलकने दें।', referenceCopy: 'गोल पारदर्शी कांच, भूरा ढक्कन, प्राकृतिक कपड़ा और डोरी। आपके चुने डिज़ाइन के अनुरूप, जार पर सीधे काले रंग में DesertCow की पहचान।', referenceStatus: 'चुनी गई पैकेजिंग दिशा · अवधारणा चित्र', packagingNote: 'यह संपादित पैकेजिंग अवधारणा है। जार का अंतिम आकार, सील और लेबल लॉन्च से पहले तय होंगे। यही अवधारणा तीनों आकारों को दर्शाती है।',
   announcement: 'पधारो म्हारे देस · उदयपुर, जोधपुर और जयपुर में जल्द', preview: 'ब्रांड और दुकान की झलक · ऑर्डर अभी शुरू नहीं हुए हैं',
   shopNav: 'हमारा घी', storyNav: 'हमारी जड़ें', qualityNav: 'अपना बैच जानें', heroEyebrow: 'हमारी जड़ों से, आपकी रसोई तक',
   heroTitle: 'थोड़ा राजस्थान।\nभरपूर अपनापन।', heroDescription: 'अपनी रसोई की गर्माहट। गरम रोटी पर घी की पहली धार। मिलिए DesertCow से — घी के प्रति हमारा प्यार, राजस्थान के अपनेपन के साथ।',
   explore: 'हमारा घी देखें ↗', discover: 'हमारी कहानी जानें →', heroFootnote: 'एक A2 बिलोना गाय का घी।\nआपके परिवार के लिए तीन आकार।', conceptCaption: 'पैकेजिंग की अवधारणा · वास्तविक उत्पाद की तस्वीरें जल्द',
-  value1: 'A2 गाय का घी', value2: 'बिलोना की परंपरा', value3: 'माटी से प्रेरित पैकेजिंग', value4: 'राजस्थान से जुड़ा',
+  value1: 'A2 गाय का घी', value2: 'बिलोना की परंपरा', value3: 'आपके चुने जार का नया रूप', value4: 'राजस्थान से जुड़ा',
   shopEyebrow: 'DESERTCOW का संग्रह', shopTitle: 'हर चम्मच में घर का स्वाद।', shopDescription: 'छोटी शुरुआत हो या पूरे परिवार के लिए।\nअपनी रसोई में DesertCow के लिए जगह बनाइए।',
   priceNote: 'दिखाए गए दाम प्रस्तावित लॉन्च मूल्य हैं। डिलीवरी शुल्क और कर का विवरण बिक्री शुरू होने से पहले तय होगा। चित्र पैकेजिंग की अवधारणा हैं; आकार अनुपात में नहीं दिखाए गए हैं।',
   storyArt: 'माटी से जुड़ा।\nमन से बनाया।', storyEyebrow: 'हमारा नाम। हमारा घर।', storyTitle: 'कुछ स्वाद\nघर ले आते हैं।',
   storyP1: 'हमारे लिए यह परिवार के साथ भोजन में घी का अपनापन है। DesertCow उसी रोज़मर्रा के स्नेह और राजस्थान की माटी की गर्माहट से प्रेरित है।',
-  storyP2: 'हमारी टेराकोटा पैकेजिंग की सोच घर के रंगों, बनावट और सादगी से जुड़ी है। शुरुआत अपनी जड़ों के पास — उदयपुर, जोधपुर और जयपुर से।', storyCta: 'अपने घी के बारे में जानें →',
+  storyP2: 'पहचाना सा गोल कांच का जार। सुनहरा घी। DesertCow की सादगी भरी पहचान। शुरुआत अपनी जड़ों के पास — उदयपुर, जोधपुर और जयपुर से।', storyCta: 'अपने घी के बारे में जानें →',
   qualityEyebrow: 'भरोसे की पहचान, साफ जानकारी', qualityTitle: 'अपने मटके की कहानी जानें।', qualityDescription: 'साफ जानकारी। वास्तविक रिपोर्ट।\nआपके भरोसे के लिए पूरी पारदर्शिता।',
   quality1Title: 'उत्पाद की साफ पहचान', quality1Copy: 'हमारी प्रस्तावित रेंज बिलोना विधि से बना A2 गाय का घी है। बिक्री के दावे तय करने से पहले आपूर्तिकर्ता के दस्तावेज़ों की समीक्षा होगी।',
   quality2Title: 'बैच से जुड़ी जांच रिपोर्ट', quality2Copy: 'हर उत्पादन बैच और हर 100 जार के समूह की जांच की योजना है। समीक्षा के बाद रिपोर्ट आपके जार के बैच कोड से जोड़ी जाएगी।',
-  quality3Title: 'सोच-समझकर पैकेजिंग', quality3Copy: 'टेराकोटा पैकेजिंग के साथ खाद्य-संपर्क, सीलिंग और परिवहन जांच पर काम होगा। अंतिम जार लॉन्च से पहले तय होगा।',
+  quality3Title: 'सोच-समझकर पैकेजिंग', quality3Copy: 'गोल कांच का जार, भूरा ढक्कन, प्राकृतिक कपड़ा, डोरी और सादा काला प्रिंट। भराई, सीलिंग और परिवहन की जांच लॉन्च से पहले पूरी होगी।',
   batchEyebrow: 'जार से रिपोर्ट तक', batchTitle: 'अपना बैच खोजें', batchDescription: 'रिपोर्ट प्रकाशित होने पर जार पर दिए बैच कोड से उसकी जांच की जानकारी देखें।', batchLabel: 'बैच कोड', batchNote: 'इस झलक में अभी कोई लैब रिपोर्ट प्रकाशित नहीं है।',
   deliveryEyebrow: 'शुरुआत अपने घर के पास', deliveryTitle: 'तीन शहर।\nएक अपनापन।', deliveryCopy: 'हमारी पहली शुरुआत राजस्थान में।\nप्रस्तावित लॉन्च के लिए अपना शहर देखें।', deliveryLabel: 'आपकी रसोई कहां है?', selectCity: 'अपना शहर चुनें', otherCity: 'कोई अन्य शहर', deliveryNote: 'डिलीवरी क्षेत्र, समय और शुल्क अभी तय किए जा रहे हैं।',
   faqEyebrow: 'आपके कुछ सवाल', faqTitle: 'हमारी रसोई से\nआपके सवालों तक।', faq1Q: 'बिलोना घी क्या है?', faq1A: 'बिलोना आमतौर पर उस पारंपरिक विधि को कहते हैं जिसमें दही मथकर मक्खन निकाला जाता है और उसे गर्म करके घी बनाया जाता है। आपूर्तिकर्ता की पुष्टि की गई विधि लॉन्च से पहले साझा करेंगे।',
@@ -38,7 +38,7 @@ function toast(message) { $('#toast').textContent = message; $('#toast').classLi
 function clearQuote() { $('#checkout-result').replaceChildren(); }
 function productCard(product) {
   const article = document.createElement('article'); article.className = 'product';
-  article.innerHTML = `<div class="product-image"><img src="/assets/desertcow-hero.png" alt="" loading="lazy" width="800" height="800"><span class="product-size"></span></div><span class="product-kicker"></span><h3></h3><p class="product-description"></p><div class="product-bottom"><div class="product-price"></div><button class="add-button" type="button"></button></div>`;
+  article.innerHTML = `<div class="product-image"><img src="/assets/desertcow-reference.png" alt="" loading="lazy" width="800" height="800"><span class="product-size"></span></div><span class="product-kicker"></span><h3></h3><p class="product-description"></p><div class="product-bottom"><div class="product-price"></div><button class="add-button" type="button"></button></div>`;
   article.querySelector('.product-size').textContent = product.size;
   article.querySelector('.product-kicker').textContent = t('A2 COW GHEE · BILONA', 'A2 गाय का घी · बिलोना');
   article.querySelector('h3').textContent = `DesertCow · ${product.size}`;
@@ -60,7 +60,7 @@ function renderCart() {
   if (!entries.length) { const p = document.createElement('p'); p.className = 'cart-empty'; p.textContent = t('Your bag is waiting for a little goodness. Explore the three jar sizes to begin.', 'आपका बैग अभी खाली है। शुरुआत के लिए तीन आकार देखें।'); $('#cart-items').append(p); }
   for (const product of entries) {
     const line = document.createElement('article'); line.className = 'cart-line';
-    line.innerHTML = '<img src="/assets/desertcow-hero.png" alt="" width="65" height="75"><div class="item-copy"><h3></h3><p></p><button class="remove-item" type="button"></button></div><div class="quantity"><button type="button">−</button><span></span><button type="button">+</button></div>';
+    line.innerHTML = '<img src="/assets/desertcow-reference.png" alt="" width="65" height="75"><div class="item-copy"><h3></h3><p></p><button class="remove-item" type="button"></button></div><div class="quantity"><button type="button">−</button><span></span><button type="button">+</button></div>';
     line.querySelector('h3').textContent = product.size;
     line.querySelector('p').textContent = money(product.pricePaise * cart[product.id]);
     const remove = line.querySelector('.remove-item'); remove.textContent = t('Remove', 'हटाएं'); remove.setAttribute('aria-label', t(`Remove ${product.size}`, `${product.size} हटाएं`)); remove.onclick = () => updateQuantity(product.id, 0);

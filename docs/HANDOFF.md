@@ -1,5 +1,9 @@
 # Session handoff
 
+## Latest update — version 0.3.0
+
+The owner explicitly requested only the supplied rounded glass jar style with DesertCow replacing Native Milk, rejecting prior generated designs. All current website jar images now use one clean edited reference-style cutout. The hero, products, story, bag and packaging section share that visual. The two-material comparison is removed. Earlier terracotta/scenic assets remain historical files only and are not referenced by the live page. Final packaging remains a concept pending production confirmation. See docs/preview-reference.png for current browser evidence. Earlier notes below describe prior iterations.
+
 ## Current state
 
 First brand/storefront preview built on 17 October 2026. English/Hindi content, owner-selected terracotta concept image, three configured sizes/prices, browser-local bag, launch-city check, honest empty batch lookup and server-priced non-persistent checkout preview. No payments or personal details are collected.

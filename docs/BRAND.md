@@ -1,5 +1,9 @@
 # Brand and packaging direction
 
+## Current visual direction — supersedes earlier concepts
+
+The owner rejected the earlier generated jar designs and requested only the supplied rounded glass reference style, with DesertCow replacing Native Milk. Use a short rounded/oval glass jar, golden ghee, brown lid, natural cloth collar/tie and simple black direct printing. No ornate paper label, scenic photo backgrounds, brass props or terracotta jars on the current site. Earlier descriptions below are historical exploration, not instructions to reintroduce those visuals. The warm site palette may remain.
+
 ## Positioning
 
 DesertCow: the warmth of Rajasthan, brought to the family table through one thoughtfully presented ghee range. Trust is built through clear sourcing, reviewed batch reports, accurate packaging and dependable service.
