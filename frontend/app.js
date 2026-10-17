@@ -2,6 +2,7 @@
 const $ = selector => document.querySelector(selector);
 const english = Object.fromEntries([...document.querySelectorAll('[data-i18n]')].map(el => [el.dataset.i18n, el.innerText]));
 const hindi = {
+  packagingEyebrow: 'DESERTCOW जार की नई झलक', packagingTitle: 'दो रूप। वही अपनापन।', packagingIntro: 'माटी से जुड़ा टेराकोटा, साथ में कांच के जार की एक झलक।\nराजस्थान से प्रेरित हमारी पहचान के दो रूप।', terracottaTitle: 'माटी का अपनापन', terracottaCopy: 'टेराकोटा, प्राकृतिक कपड़ा और जूट की डोरी। घर के रंगों से प्रेरित हमारी मुख्य पैकेजिंग दिशा।', terracottaStatus: 'मुख्य पैकेजिंग अवधारणा', glassTitle: 'सुनहरी झलक', glassCopy: 'गोल कांच के जार से झलकता घी का सुनहरा रंग, DesertCow के उसी माटी से जुड़े अंदाज़ में।', glassStatus: 'वैकल्पिक पैकेजिंग की झलक', packagingNote: 'दोनों चित्र पैकेजिंग की अवधारणाएं हैं। हर आकार का अंतिम जार, सामग्री और सील लॉन्च से पहले तय होंगे।',
   announcement: 'पधारो म्हारे देस · उदयपुर, जोधपुर और जयपुर में जल्द', preview: 'ब्रांड और दुकान की झलक · ऑर्डर अभी शुरू नहीं हुए हैं',
   shopNav: 'हमारा घी', storyNav: 'हमारी जड़ें', qualityNav: 'अपना बैच जानें', heroEyebrow: 'हमारी जड़ों से, आपकी रसोई तक',
   heroTitle: 'थोड़ा राजस्थान।\nभरपूर अपनापन।', heroDescription: 'अपनी रसोई की गर्माहट। गरम रोटी पर घी की पहली धार। मिलिए DesertCow से — घी के प्रति हमारा प्यार, राजस्थान के अपनेपन के साथ।',

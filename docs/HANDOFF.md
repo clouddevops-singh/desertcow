@@ -18,4 +18,6 @@ Business identity/registration information, support and WhatsApp contact, suppli
 
 ## Next action
 
+Packaging update: the owner additionally requested the rounded glass-jar reference for diversity. An original DesertCow glass concept now appears in the story section and a bilingual terracotta/glass comparison section. The hero and shop retain terracotta; no new product SKU or size-to-material mapping was added. Evidence: `docs/preview-packaging.png`. Latest source version is 0.2.0.
+
 Review the storefront and brand concept with the owner; collect physical jar dimensions and supplier evidence. Select the live-commerce platform and hosting path after checking operational requirements. Do not enable live ordering by simply changing preview text or adding a fake payment button.

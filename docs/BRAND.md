@@ -13,6 +13,7 @@ Primary line: **A little Rajasthan. A lot of home.** Hindi companion: **म्�
 - Ink: `#35271F`; muted brown: `#766759`; brass accent: `#AA7C34`.
 - Editorial serif headings, readable sans-serif text, ample space and restrained arches.
 - Supplied concept: terracotta vessel, cow line art, cloth cover, jute tie and kraft hangtag.
+- Supporting glass exploration: rounded clear jar, golden ghee, natural cloth collar, jute tie and original ivory/terracotta DesertCow label. Use in selected story/design sections for diversity; do not imply an extra available product variant.
 - The website navigation's geometric cow mark is an initial UI motif. It is not the final packaging logo. Commission/approve one consistent vector logo before printing.
 
 Avoid generic green 'organic' badges, invented testing seals, exaggerated health language, fake testimonials, stock farm photos presented as the supplier's farm and unverified breed claims.

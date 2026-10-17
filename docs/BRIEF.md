@@ -18,7 +18,7 @@ Name: DesertCow. Website copy uses the one-word brand; the supplied packaging co
 
 English and Hindi, with restrained Rajasthani expressions. Native review of Hindi/Rajasthani copy is required. Warm, clean, authentic, trustworthy and rooted in Rajasthan.
 
-The owner explicitly chose terracotta jars and the supplied Desert Cow concept: cow illustration, sandstone setting, cloth cover, jute tie and hangtag. A glass-jar reference is superseded. Concept visuals do not establish the actual production jar or food-contact suitability.
+The owner explicitly chose terracotta jars and the supplied Desert Cow concept: cow illustration, sandstone setting, cloth cover, jute tie and hangtag. They subsequently authorized a rounded glass-jar design in supporting sections to show diversity. Terracotta remains the main direction; glass is an alternative concept, not a confirmed additional SKU. Use original DesertCow branding rather than the reference competitor's logo or name. Concept visuals do not establish the actual production jar or food-contact suitability.
 
 ## Deliverables
 
