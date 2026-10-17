@@ -4,7 +4,7 @@
 
 The owner requested the entire supplied matki photograph as the website logo image, including jar, cloth, tag and background. They explicitly rejected the extracted cow/wordmark-only interpretation. Header/footer and favicon now use `desertcow-logo.jpg`, copied unchanged from the attachment, with contain sizing. Both terracotta and glass product images remain in their previously agreed sections. Public build includes the JPEG. Source d99c611 is pushed.
 
-Deployment attempt dpl_CqL59XyQN8zeJzPTmvs7rf3945HR is BLOCKED: Vercel says the commit author does not have permission to create deployments for the project. Do not report this update as live. Existing public deployment remains available. The Hobby owner must connect the matching Git provider/account or resolve verified author identity in Vercel account settings before retrying. Do not falsify commit authorship or remove metadata to bypass the check. No billing change is needed for account linking.
+The earlier author-permission block is resolved: the owner connected GitHub and verified the commit email, and GitHub now attributes commits to clouddevops-singh. Deployment dpl_FHkgjBPf55TXRsvNHG21scdf8zEH is READY at https://desertcow.vercel.app, with immutable URL https://desertcow-2syx4qok2-potential-98.vercel.app. The full matki-photo logo is LIVE in header/footer and its downloaded bytes match the supplied JPEG exactly. Both jar designs and the hosted catalogue/delivery/checkout preview were reverified. No billing changes were made. Deployed source f56f3e5.
 
 ## Vercel deployment preparation
 

@@ -10,6 +10,8 @@ Intended target: Potential-98, project desertcow, standard Node runtime, free ve
 
 ## Verified deployment
 
+Latest update: full supplied matki photograph is live as header/footer logo. Deployment dpl_FHkgjBPf55TXRsvNHG21scdf8zEH (source f56f3e5), immutable URL https://desertcow-2syx4qok2-potential-98.vercel.app. READY; both logos loaded in the browser; exact JPEG bytes verified; both jar images and preview API flow pass. GitHub author identity was resolved by the owner's GitHub connection and verified email. Earlier deployment details below are historical.
+
 - URL: https://desertcow.vercel.app
 - Immutable deployment: https://desertcow-atkfukm2x-potential-98.vercel.app
 - State: READY; target: production environment serving the non-transactional preview.
