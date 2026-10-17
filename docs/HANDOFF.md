@@ -1,5 +1,11 @@
 # Session handoff
 
+## Current approved direction — version 0.4.0
+
+The owner clarified that BOTH images are required: the supplied terracotta Rajasthan jar and the rounded glass reference with DesertCow replacing Native Milk. Keep them together: terracotta hero/story; reference glass shop/bag; both in packaging. This supersedes all earlier exclusive/single-image directions. Neither is a confirmed material-specific SKU.
+
+Earlier notes below describe superseded iterations where they conflict with this direction.
+
 ## Latest update — version 0.3.0
 
 The owner explicitly requested only the supplied rounded glass jar style with DesertCow replacing Native Milk, rejecting prior generated designs. All current website jar images now use one clean edited reference-style cutout. The hero, products, story, bag and packaging section share that visual. The two-material comparison is removed. Earlier terracotta/scenic assets remain historical files only and are not referenced by the live page. Final packaging remains a concept pending production confirmation. See docs/preview-reference.png for current browser evidence. Earlier notes below describe prior iterations.

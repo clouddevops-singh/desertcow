@@ -1,5 +1,11 @@
 # Brand and packaging direction
 
+## Current approved direction — version 0.4.0
+
+The owner clarified that BOTH images are required: the supplied terracotta Rajasthan jar and the rounded glass reference with DesertCow replacing Native Milk. Keep them together: terracotta hero/story; reference glass shop/bag; both in packaging. This supersedes all earlier exclusive/single-image directions. Neither is a confirmed material-specific SKU.
+
+Earlier notes below describe superseded iterations where they conflict with this direction.
+
 ## Current visual direction — supersedes earlier concepts
 
 The owner rejected the earlier generated jar designs and requested only the supplied rounded glass reference style, with DesertCow replacing Native Milk. Use a short rounded/oval glass jar, golden ghee, brown lid, natural cloth collar/tie and simple black direct printing. No ornate paper label, scenic photo backgrounds, brass props or terracotta jars on the current site. Earlier descriptions below are historical exploration, not instructions to reintroduce those visuals. The warm site palette may remain.

@@ -1,6 +1,6 @@
 # DesertCow
 
-A Rajasthan-rooted ghee storefront and commerce foundation. One planned A2 bilona cow ghee range, in 250 ml, 500 ml and 1 litre. The latest packaging concept follows the owner's rounded glass jar reference with DesertCow branding.
+A Rajasthan-rooted ghee storefront and commerce foundation. One planned A2 bilona cow ghee range, in 250 ml, 500 ml and 1 litre. Both owner-selected visuals are used: the terracotta Rajasthan jar and the rounded glass reference with DesertCow branding.
 
 ## Run
 

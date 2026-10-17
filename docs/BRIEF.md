@@ -1,5 +1,11 @@
 # DesertCow: agreed project brief
 
+## Current approved direction — version 0.4.0
+
+The owner clarified that BOTH images are required: the supplied terracotta Rajasthan jar and the rounded glass reference with DesertCow replacing Native Milk. Keep them together: terracotta hero/story; reference glass shop/bag; both in packaging. This supersedes all earlier exclusive/single-image directions. Neither is a confirmed material-specific SKU.
+
+Earlier notes below describe superseded iterations where they conflict with this direction.
+
 ## Business
 
 Ghee only. The owner has a supplier, ghee and jars and will manage production and inventory. Filling, sealing and labelling arrangements are needed now. Business entity details, registrations/licence details and customer support are unresolved.

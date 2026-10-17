@@ -4,7 +4,7 @@ Read the root AutoCow AGENTS.md when available, then docs/BRIEF.md, ROADMAP.md a
 
 - Keep frontend/backend inside this project.
 - Product: one A2 bilona cow ghee range; 250 ml ₹599, 500 ml ₹1,099, 1 L ₹1,799. Prices are owner-provided; tax/delivery treatment is unresolved.
-- Latest owner direction supersedes previous concepts: use ONLY the supplied rounded glass jar reference style throughout the website, with DesertCow replacing Native Milk. Preserve the jar form, brown lid, cloth collar, tie and simple black direct print. Do not reintroduce terracotta, scenic jar concepts or ornate paper-label redesigns. All sizes use the reference concept until actual samples are photographed.
+- Latest owner direction: keep BOTH images. Use the supplied terracotta Rajasthan image in the hero/story and the rounded glass reference with DesertCow black print in the shop/bag and supporting sections. Show both together in packaging. Do not replace one with the other. Do not use the earlier ornate paper-label glass design.
 - English/Hindi with light Rajasthani expressions, subject to native-language review.
 - Launch cities: Udaipur, Jodhpur, Jaipur. City coverage is not yet a verified PIN-code or delivery SLA promise.
 - The owner intends a report for each production batch and each 100 jars. Actual report coverage and lab results must be verified. Never invent reports or imply published tests exist.
