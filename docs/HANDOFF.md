@@ -4,11 +4,13 @@
 
 First brand/storefront preview built on 17 October 2026. English/Hindi content, owner-selected terracotta concept image, three configured sizes/prices, browser-local bag, launch-city check, honest empty batch lookup and server-priced non-persistent checkout preview. No payments or personal details are collected.
 
-AutoCow root registry and isolation rules created. Code and release folders are independent projects. A private DesertCow Slack channel was created in Potential-98; IDs are in the root registry. GitHub private repository creation/push and final release verification are tracked in the delivery session.
+AutoCow root registry and isolation rules created. Code and release folders are independent projects. A private DesertCow Slack channel was created in Potential-98; IDs are in the root registry. The workflow and code repositories were created in the owner's selected GitHub account, pushed and verified private with default branch main. Release packaging/push is completed by the delivery session after this source commit.
 
 ## Verification
 
 Run `npm test` from this project. Tests cover server-authoritative pricing, quantity/product validation, city restrictions, unconfigured live-order endpoints, checkout origin checks, refusal of personal details, report availability, malformed JSON and path traversal. Browser review is also required for visual and interactive behavior.
+
+Initial verification: all three commerce/API tests passed with local loopback networking. Browser checks verified a 500 ml bag/₹1,099 checkout preview for Jaipur, Hindi switching and line breaks at a 390 px mobile viewport, loaded images, no horizontal overflow, unpublished batch messaging, and Udaipur launch eligibility. Desktop evidence is saved in `docs/preview-desktop.png`. Source push is not a hosted deployment.
 
 ## Remaining launch dependencies
 
