@@ -15,3 +15,7 @@ This is a functional local preview, not a live shop. The cart, language switch, 
 The A2/bilona product positioning comes from the owner and remains subject to supplier documentation review. Packaging visuals are concepts. Actual jars, seals, capacities, labels, net weights and delivery protection must be verified before production printing or sales.
 
 Read `docs/ROADMAP.md` for the complete delivery scope and `docs/HANDOFF.md` for the next session. Release snapshots are managed from the AutoCow workflow root.
+
+## Vercel
+
+Run `npm run build` for the allowlisted static output in `dist/`. The checked-in Vercel configuration routes API requests to the shared-catalogue serverless preview adapter. See `docs/DEPLOYMENT.md` for target, plan and verification constraints. A successful build does not mean a deployment exists.

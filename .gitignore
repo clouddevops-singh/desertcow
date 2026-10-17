@@ -5,3 +5,5 @@ node_modules/
 runtime/
 coverage/
 *.log
+dist/
+.vercel/

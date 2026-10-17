@@ -1,5 +1,11 @@
 # Session handoff
 
+## Vercel deployment preparation
+
+The owner requested a free Vercel deployment. Added an allowlisted static build, a Vercel Web Request/Response API adapter using the shared catalogue/pricing module, security headers and API rewrites. Both jar images are preserved. `npm run build` and all five API/commerce tests pass. The connected Vercel account reports Hobby, with no active trial. No paid features are enabled.
+
+The connector returned 403 forbidden for project creation in Potential-98. The documented CLI fallback was installed/run; it is signed out. An official device-login flow is waiting for the owner. No hosted deployment or URL is confirmed yet. After authentication, verify the CLI identity and the same team, create/link desertcow, deploy the exact committed source and test the public homepage, assets, catalogue, delivery and checkout preview before marking deployed. Do not enable live orders or payments.
+
 ## Current approved direction — version 0.4.0
 
 The owner clarified that BOTH images are required: the supplied terracotta Rajasthan jar and the rounded glass reference with DesertCow replacing Native Milk. Keep them together: terracotta hero/story; reference glass shop/bag; both in packaging. This supersedes all earlier exclusive/single-image directions. Neither is a confirmed material-specific SKU.

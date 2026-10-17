@@ -8,6 +8,7 @@
   },
   "scripts": {
     "start": "node backend/server.mjs",
+    "build": "node tools/build.mjs",
     "dev": "node --watch backend/server.mjs",
     "test": "node --test"
   }
