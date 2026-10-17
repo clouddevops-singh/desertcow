@@ -1,5 +1,9 @@
 # Session handoff
 
+## Full matki image as logo
+
+The owner requested the entire supplied matki photograph as the website logo image, including jar, cloth, tag and background. They explicitly rejected the extracted cow/wordmark-only interpretation. Header/footer and favicon now use `desertcow-logo.jpg`, copied unchanged from the attachment, with contain sizing. Both terracotta and glass product images remain in their previously agreed sections. Public build includes the JPEG. Deploy this update to the existing Vercel Hobby project; no billing changes are needed.
+
 ## Vercel deployment preparation
 
 The owner requested a free Vercel deployment. Added an allowlisted static build, a Vercel Web Request/Response API adapter using the shared catalogue/pricing module, security headers and API rewrites. Both jar images are preserved. `npm run build` and all five API/commerce tests pass. The connected Vercel account reports Hobby, with no active trial. No paid features are enabled.

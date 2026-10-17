@@ -9,3 +9,9 @@
 
 /* Keep BOTH owner-selected jar visuals. */
 .image-frame{border-radius:240px 240px 6px 6px;background:var(--cream);aspect-ratio:1/1.16}.image-frame>img{object-fit:cover;object-position:60% center;padding:0}.story-art{border-radius:180px 180px 0 0}.story-art img{object-fit:cover;padding:0;filter:brightness(.88)}.packaging-grid img{height:auto;aspect-ratio:1.35;object-fit:cover;padding:0}.packaging-grid figure:nth-child(2) img{object-fit:contain;padding:25px}.product-image img{object-fit:contain;padding:25px}@media(max-width:760px){.image-frame{aspect-ratio:1.08;border-radius:180px 180px 4px 4px}.image-frame>img{padding:0}.packaging-grid img{height:auto;aspect-ratio:1.2}}
+
+/* Approved jar artwork is also the website logo. */
+.header{padding-block:9px}.header .brand .brand-logo{width:180px;height:100px;object-fit:contain}.footer .brand .brand-logo{width:190px;height:110px;object-fit:contain}@media(max-width:760px){.header .brand .brand-logo{width:145px;height:80px}.header{padding-block:9px}.footer .brand .brand-logo{width:170px;height:95px}}
+
+/* Owner requested the entire matki photograph as the logo image. */
+.header .brand .brand-logo{width:150px;height:100px;object-fit:contain}.footer .brand .brand-logo{width:180px;height:120px;object-fit:contain}@media(max-width:760px){.header .brand .brand-logo{width:120px;height:80px}.footer .brand .brand-logo{width:150px;height:100px}}
