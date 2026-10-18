@@ -2,6 +2,8 @@
 
 ## HTTPS and Android intake — 18 October 2026
 
+Source 50a5760 is pushed. Latest preview READY: dpl_D5wL9Brz12NoCgr7xKqqdPmFNMdh at https://desertcow-lc5g3e4bi-potential-98.vercel.app/store.html (Vercel account sign-in protection). Public browsing/guest add-to-bag verified locally in browser; screenshot root .autocow/public-shop-preview.png. No live payment or device enrollment credentials were generated for the owner. Eleven checks, build and disposable real-DB observer test passed.
+
 Owner selected their own gateway with Android observer, receiving UPI 8296908984-3@ybl, PhonePe or direct bank alerts. Exact displayed payee name, receiving bank and device remain required. Secure intake implementation and migration 002-observer.sql now exist in backend/gateway*.mjs. No fork source was vendored: its wire contract was reviewed and an isolated request-driven intake adapter was written. Pairing tokens are random/single-use/short-lived, signature headers mandatory, device secrets encrypted, alerts deduplicated and raw SMS text not persisted. Every alert remains review-required and cannot settle orders. Pending: owner-admin pairing interface, Android transport changes, reliable credit matching, checkout service, real device test and payments subdomain. Details: docs/GATEWAY-VERCEL.md.
 
 Eleven checks pass; real DB synthetic observer verification passed for pairing reuse rejection, unsigned/tampered/revoked-device denial, deduplication and no automatic settlement. Synthetic device/token/events removed. Migration applied only to development DB. Public collection/bag is now visible without login and guest bag imports into an empty signed-in saved bag.
