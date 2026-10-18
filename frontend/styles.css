@@ -15,3 +15,4 @@
 
 /* Owner requested the entire matki photograph as the logo image. */
 .header .brand .brand-logo{width:150px;height:100px;object-fit:contain}.footer .brand .brand-logo{width:180px;height:120px;object-fit:contain}@media(max-width:760px){.header .brand .brand-logo{width:120px;height:80px}.footer .brand .brand-logo{width:150px;height:100px}}
+.account-link{display:inline-block;border:1px solid var(--clay);border-radius:5px;padding:8px 12px;color:var(--clay);font-size:12px;font-weight:700;white-space:nowrap}@media(max-width:760px){.header-actions{gap:10px;flex-wrap:wrap;justify-content:flex-end}.account-link{font-size:11px;padding:6px 8px}.header{gap:12px}}
