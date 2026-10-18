@@ -1,6 +1,6 @@
 # DesertCow gateway adaptation
 
-Owner chose their own gateway to avoid processor gateway fees, with an Android observer initially. Receiving UPI: `8296908984-3@ybl`; exact displayed payee name and receiving bank must still be confirmed. PhonePe or direct bank alerts are proposed. No UPI PIN, OTP or banking credentials are needed by this code.
+Owner chose their own gateway to avoid processor gateway fees, with an Android observer initially. Receiving UPI: `8296908984-3@ybl`; owner supplied payee/account holder Bhupendra Singh Sisodiya and HDFC Bank. The receiving account relationship is not independently verified. PhonePe or direct bank alerts are proposed. No UPI PIN, OTP or banking credentials are needed by this code.
 
 ## What is implemented
 

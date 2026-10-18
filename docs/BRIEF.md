@@ -2,6 +2,8 @@
 
 ## Commerce inputs — 18 October 2026
 
+Payment owner details: receiving bank HDFC; payee/account holder Bhupendra Singh Sisodiya; receiving UPI 8296908984-3@ybl. These are owner-provided configuration inputs, not a verified match to the bank account. Android PhonePe/direct bank alerts chosen for initial own-gateway work.
+
 Opening inventory: 100 jars per size. Listed prices include applicable taxes. Delivery ₹99, 3–5 days, urban Udaipur/Jodhpur/Jaipur only, no rural areas. Exact PIN list remains unresolved. Admin/support: sisodiyasubscription@gmail.com; WhatsApp +91 8296908984. driftdrape.com is managed at Hostinger and authorized for shop/payment subdomains. Vercel-only/free hosting is requested; gateway verification method is still being chosen.
 
 ## Current approved direction — version 0.4.0

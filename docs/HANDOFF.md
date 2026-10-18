@@ -1,5 +1,13 @@
 # Session handoff
 
+## Public customer login — 18 October 2026
+
+LIVE and verified: deployment dpl_HTBkvVqiQtS3EF9G9NWfTjKob6Ab, source 2a733aa, custom domain https://desertcow.driftdrape.com. Homepage has Login / Sign up → /store.html#account. Public home/account/config/session endpoints return 200 without Vercel login. Signup, authenticated customer session and logout verified on the custom domain with a disposable synthetic account, then removed. Browser opened the live account form. Production checkout remains disabled; paymentConfigured=false. Code remains on development-18-10-26 as requested, not merged into main. Further development tests must use development DB, never public customer data.
+
+Owner could not find login on the main domain because development changes were only on protected previews. Added explicit Login / Sign up header link to /store.html#account and production trusted origins. Created a separate Neon free_v3 resource desertcow-production, connected only to production; existing development DB remains isolated. Production auth secret is independently generated, canonical auth URL https://desertcow.driftdrape.com; STORE_LIVE=false, STORE_TAX_APPROVED=true. Applied account/commerce/observer schemas to the new DB and seeded approved 100 jars per size once. No live orders/payment collection are enabled. Environment values are in ignored .env.production.local; never print or commit them. Public deployment verification follows.
+
+Owner confirmed HDFC Bank, payee/account holder Bhupendra Singh Sisodiya, receiving UPI 8296908984-3@ybl. This is configuration supplied by owner, not bank verification. No owner admin grant has been performed. Real Android setup, payment matching, email verification/recovery and final operational/policy approvals remain.
+
 ## HTTPS and Android intake — 18 October 2026
 
 Source 50a5760 is pushed. Latest preview READY: dpl_D5wL9Brz12NoCgr7xKqqdPmFNMdh at https://desertcow-lc5g3e4bi-potential-98.vercel.app/store.html (Vercel account sign-in protection). Public browsing/guest add-to-bag verified locally in browser; screenshot root .autocow/public-shop-preview.png. No live payment or device enrollment credentials were generated for the owner. Eleven checks, build and disposable real-DB observer test passed.
