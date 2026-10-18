@@ -2,6 +2,10 @@
 
 ## Latest owner inputs and hosted verification — 18 October 2026
 
+Latest READY deployment: dpl_7HscMcpFhZMg4A7S7aMeBqvjbdM8, source 1cb55dc, https://desertcow-cjgmhwnqn-potential-98.vercel.app/store.html. Config endpoint verifies tax included, delivery 9900 paise, liveOrders=false and paymentConfigured=false. This is an authenticated Vercel preview, not public sales. No paid plan enabled.
+
+Hostinger connector setup was rejected by automatic approval review because its skill requires nine persistent global MCP registrations beyond this DNS task's authorization. No settings were changed. Exact required DNS CNAME is documented below; owner can add it manually or explicitly authorize the broader connector setup. Relevant skill C:/Users/Neo/.codex/plugins/cache/openai-curated-remote/hostinger-connector/0.1.0/skills/hostinger/SKILL.md mandates all nine and a restart. Do not retry broad registration without owner approval.
+
 100 jars per size were recorded once with an opening-stock audit. Prices include applicable taxes (owner confirmed); delivery ₹99 / 3–5 days in urban Udaipur, Jodhpur and Jaipur only. Exact eligible urban PIN codes remain to be mapped. Admin/support email and phone are recorded below. Owner requires Vercel-only hosting, authorizes driftdrape.com subdomains, and confirms Hostinger manages DNS. Owner is considering alternatives to the Android bank observer; recommended hosted payment-provider webhooks or manual bank verification for a small launch. Do not replace the requested gateway without the owner's selection.
 
 Provisioned one free Neon development database, with account/commerce migrations applied; connected to development/preview only. Hosted preview dpl_Krk3Khtbt8Mg2XDH5LUHMoNVqRDW at https://desertcow-12htiq3dm-potential-98.vercel.app is READY/protected. Hosted signup, session cookie and persistent cart verified with synthetic data, then removed. Nine unit/API checks pass. Both jar images/full matki logo retained. Local visual preview on port 4180 remains running alongside original 4173; browser rendering verified.
