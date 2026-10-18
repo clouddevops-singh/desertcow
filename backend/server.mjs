@@ -22,11 +22,11 @@ export function createApp() {
     res.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
     try {
       const url = new URL(req.url, 'http://localhost');
-      if (url.pathname.startsWith('/api/store/') || url.pathname.startsWith('/api/auth/')) {
+      if (url.pathname.startsWith('/api/store/') || url.pathname.startsWith('/api/auth/') || url.pathname.startsWith('/api/v1/')) {
         const {handleStore}=await import('./store.mjs');
         const origin=`http://${req.headers.host}`;
         const request=new Request(new URL(req.url,origin),{method:req.method,headers:req.headers,...(!['GET','HEAD'].includes(req.method)?{body:req,duplex:'half'}:{})});
-        const response=await handleStore(request,url.pathname);
+        const response=url.pathname.startsWith('/api/v1/')?await (await import('./gateway.mjs')).gateway(request,url.pathname):await handleStore(request,url.pathname);
         res.writeHead(response.status,Object.fromEntries([...response.headers].filter(([key])=>key!=='set-cookie')));
         const cookies=response.headers.getSetCookie(); if(cookies.length) res.setHeader('Set-Cookie',cookies);
         return res.end(Buffer.from(await response.arrayBuffer()));

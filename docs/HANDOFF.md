@@ -1,5 +1,13 @@
 # Session handoff
 
+## HTTPS and Android intake — 18 October 2026
+
+Owner selected their own gateway with Android observer, receiving UPI 8296908984-3@ybl, PhonePe or direct bank alerts. Exact displayed payee name, receiving bank and device remain required. Secure intake implementation and migration 002-observer.sql now exist in backend/gateway*.mjs. No fork source was vendored: its wire contract was reviewed and an isolated request-driven intake adapter was written. Pairing tokens are random/single-use/short-lived, signature headers mandatory, device secrets encrypted, alerts deduplicated and raw SMS text not persisted. Every alert remains review-required and cannot settle orders. Pending: owner-admin pairing interface, Android transport changes, reliable credit matching, checkout service, real device test and payments subdomain. Details: docs/GATEWAY-VERCEL.md.
+
+Eleven checks pass; real DB synthetic observer verification passed for pairing reuse rejection, unsigned/tampered/revoked-device denial, deduplication and no automatic settlement. Synthetic device/token/events removed. Migration applied only to development DB. Public collection/bag is now visible without login and guest bag imports into an empty signed-in saved bag.
+
+At 07:32 UTC, about six minutes after the requested wait began, desertcow.driftdrape.com returned HTTP 200 over validated HTTPS. Vercel DNS verification is configured-correctly with expected CNAME. Main domain still serves existing production storefront; development changes remain preview only. One-time delayed automation was not created: COUNT=1 had no future runs and COUNT=2 was rejected as exceeding one requested check. Check was completed within this session instead; no ongoing monitoring is needed.
+
 ## Latest owner inputs and hosted verification — 18 October 2026
 
 Latest READY deployment: dpl_7HscMcpFhZMg4A7S7aMeBqvjbdM8, source 1cb55dc, https://desertcow-cjgmhwnqn-potential-98.vercel.app/store.html. Config endpoint verifies tax included, delivery 9900 paise, liveOrders=false and paymentConfigured=false. This is an authenticated Vercel preview, not public sales. No paid plan enabled.

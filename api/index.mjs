@@ -12,8 +12,10 @@ async function storeRequest(request,url,path) {
   const {handleStore}=await import('../backend/store.mjs');
   return handleStore(new Request(target,request),path);
 }
+async function observerRequest(request,path){const target=new URL(request.url);target.pathname=path;target.searchParams.delete('_route');const {gateway}=await import('../backend/gateway.mjs');return gateway(new Request(target,request),path);}
 export function GET(request) {
   const { url, path } = route(request);
+  if(path.startsWith('/api/v1/'))return observerRequest(request,path);
   if (path.startsWith('/api/store/') || path.startsWith('/api/auth/')) return storeRequest(request,url,path);
   if (path === '/api/health') return json({ status: 'ok', mode: 'preview', liveOrders: false });
   if (path === '/api/catalog') return json({ products: catalog, cities, currency: 'INR', mode: 'preview' });
@@ -31,6 +33,7 @@ export function GET(request) {
 }
 export async function POST(request) {
   const { url, path } = route(request);
+  if(path.startsWith('/api/v1/'))return observerRequest(request,path);
   if (path.startsWith('/api/store/') || path.startsWith('/api/auth/')) return storeRequest(request,url,path);
   if (path !== '/api/checkout/preview') return json({ error: 'Live orders and payments are not enabled.' }, 404);
   if (request.headers.get('origin') && request.headers.get('origin') !== url.origin) return json({ error: 'Cross-origin checkout is not allowed.' }, 403);
