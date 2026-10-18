@@ -22,6 +22,15 @@ export function createApp() {
     res.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
     try {
       const url = new URL(req.url, 'http://localhost');
+      if (url.pathname.startsWith('/api/store/') || url.pathname.startsWith('/api/auth/')) {
+        const {handleStore}=await import('./store.mjs');
+        const origin=`http://${req.headers.host}`;
+        const request=new Request(new URL(req.url,origin),{method:req.method,headers:req.headers,...(!['GET','HEAD'].includes(req.method)?{body:req,duplex:'half'}:{})});
+        const response=await handleStore(request,url.pathname);
+        res.writeHead(response.status,Object.fromEntries([...response.headers].filter(([key])=>key!=='set-cookie')));
+        const cookies=response.headers.getSetCookie(); if(cookies.length) res.setHeader('Set-Cookie',cookies);
+        return res.end(Buffer.from(await response.arrayBuffer()));
+      }
       if (req.method === 'GET' && url.pathname === '/api/health') return json(res, 200, { status: 'ok', mode: 'preview', liveOrders: false });
       if (req.method === 'GET' && url.pathname === '/api/catalog') return json(res, 200, { products: catalog, cities, currency: 'INR', mode: 'preview' });
       if (req.method === 'GET' && url.pathname === '/api/delivery') {

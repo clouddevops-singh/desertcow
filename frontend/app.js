@@ -98,15 +98,7 @@ $('#delivery-form').addEventListener('submit', async event => {
   catch { output.textContent = t('Could not check delivery. Please try again.', 'डिलीवरी की जानकारी नहीं मिल सकी। फिर कोशिश करें।'); }
 });
 $('#checkout-form').addEventListener('submit', async event => {
-  event.preventDefault(); const button = $('#checkout-button'); button.disabled = true; const output = $('#checkout-result'); output.textContent = t('Preparing your preview…', 'आपकी झलक तैयार हो रही है…');
-  try {
-    const response = await fetch('/api/checkout/preview', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ items: Object.entries(cart).map(([productId, quantity]) => ({ productId, quantity })), city: $('#checkout-city').value, paymentMethod: $('#payment-method').value }) });
-    const data = await response.json(); if (!response.ok) throw new Error(data.error);
-    output.replaceChildren(); const title = document.createElement('strong'); title.textContent = t('Your checkout preview is ready.', 'चेकआउट की झलक तैयार है।');
-    const details = document.createElement('p'); details.textContent = `${data.reference} · ${data.city} · ${money(data.subtotalPaise)}`;
-    const note = document.createElement('p'); note.textContent = t('No order has been placed. No payment has been taken. Final delivery charges, taxes and payment methods will be available when the shop opens.', 'कोई ऑर्डर दर्ज नहीं हुआ और कोई भुगतान नहीं लिया गया। डिलीवरी शुल्क, कर और भुगतान विकल्प दुकान शुरू होने पर तय होंगे।'); output.append(title, details, note);
-  } catch (e) { output.textContent = t(`Could not prepare checkout: ${e.message}`, 'चेकआउट की झलक नहीं बन सकी। कृपया फिर कोशिश करें।'); }
-  finally { button.disabled = Object.keys(cart).length === 0; }
+  event.preventDefault(); location.assign('/store.html');
 });
 document.querySelectorAll('.policy-open').forEach(button => button.addEventListener('click', () => {
   const isPrivacy = button.dataset.policy === 'privacy';

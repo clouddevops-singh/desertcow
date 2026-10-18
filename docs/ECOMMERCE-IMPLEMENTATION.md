@@ -65,3 +65,7 @@ Reviewed `docs/DEVELOPER_INTEGRATION.md`, merchant SDK client, payment routes, s
 ## Verification before sales
 
 Use real Postgres in integration tests. Verify account/session isolation, cart merge, cross-user address/order access denial, concurrent stock reservation, tampered prices, duplicate checkout requests, invalid/replayed/wrong-amount webhooks, gateway retries, payment return without verified payment, cancellation/release and admin access. Run a controlled end-to-end hosted payment/fulfillment rehearsal only with owner-approved gateway setup. A test double in a unit test is not evidence of a working live gateway.
+# Implementation update — 18 October 2026
+
+Free Neon resource is provisioned and connected to development/preview. Account/session and commerce schema is applied. Accounts, saved carts, price quotes, transactional orders, stock checks, admin access boundaries and UPI adapter are implemented. Synthetic database integration tests passed; this is not a live payment verification. Current owner inputs: support/admin sisodiyasubscription@gmail.com, WhatsApp +91 8296908984, shipping 9900 paise. Missing stock/tax/PINs, seller/policies, sender and running gateway keep live ordering disabled.
+

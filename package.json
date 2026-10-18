@@ -7,9 +7,15 @@
     "node": ">=22"
   },
   "scripts": {
-    "start": "node backend/server.mjs",
+    "start": "node --env-file-if-exists=.env.local backend/server.mjs",
     "build": "node tools/build.mjs",
-    "dev": "node --watch backend/server.mjs",
-    "test": "node --test"
+    "dev": "node --env-file-if-exists=.env.local --watch backend/server.mjs",
+    "test": "node --test",
+    "db:migrate": "node --env-file=.env.local tools/migrate.mjs"
+  },
+  "dependencies": {
+    "@vercel/functions": "3.10.1",
+    "better-auth": "1.7.10",
+    "pg": "8.23.1"
   }
 }

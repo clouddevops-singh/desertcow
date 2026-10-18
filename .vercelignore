@@ -6,5 +6,9 @@ tests
 runtime
 coverage
 dist
+.agents
+tools/setup-auth-secret.mjs
+tools/grant-admin.mjs
+tools/verify-database.mjs
 frontend/assets/desertcow-glass.png
 frontend/assets/PROVENANCE.md

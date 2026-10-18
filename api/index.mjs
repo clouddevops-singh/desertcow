@@ -7,8 +7,14 @@ function route(request) {
   const path = url.searchParams.get('_route');
   return { url, path: path === null ? url.pathname : `/api/${path}` };
 }
+async function storeRequest(request,url,path) {
+  const target=new URL(request.url); target.pathname=path; target.searchParams.delete('_route');
+  const {handleStore}=await import('../backend/store.mjs');
+  return handleStore(new Request(target,request),path);
+}
 export function GET(request) {
   const { url, path } = route(request);
+  if (path.startsWith('/api/store/') || path.startsWith('/api/auth/')) return storeRequest(request,url,path);
   if (path === '/api/health') return json({ status: 'ok', mode: 'preview', liveOrders: false });
   if (path === '/api/catalog') return json({ products: catalog, cities, currency: 'INR', mode: 'preview' });
   if (path === '/api/delivery') {
@@ -25,6 +31,7 @@ export function GET(request) {
 }
 export async function POST(request) {
   const { url, path } = route(request);
+  if (path.startsWith('/api/store/') || path.startsWith('/api/auth/')) return storeRequest(request,url,path);
   if (path !== '/api/checkout/preview') return json({ error: 'Live orders and payments are not enabled.' }, 404);
   if (request.headers.get('origin') && request.headers.get('origin') !== url.origin) return json({ error: 'Cross-origin checkout is not allowed.' }, 403);
   if (!(request.headers.get('content-type') || '').startsWith('application/json')) return json({ error: 'Use application/json.' }, 415);
@@ -38,3 +45,5 @@ export async function POST(request) {
     return json({ ...quote(input), reference: `PREVIEW-${randomUUID().slice(0, 8).toUpperCase()}` });
   } catch (error) { return json({ error: error instanceof SyntaxError ? 'Invalid JSON.' : error.message }, 400); }
 }
+export const PUT=POST;
+export const DELETE=POST;

@@ -1,5 +1,17 @@
 # Session handoff
 
+## Persistent commerce implementation — 18 October 2026
+
+Branch `development-18-10-26`. Owner accepted Neon terms. Provisioned exactly one `free_v3` resource, `desertcow-development`, connected only to development/preview. Database and auth secrets are ignored environment values, never committed. Better Auth 1.7.10 + pg use the real database. Explicit migrations create account/session/rate-limit tables and commerce tables. `store.html` provides accounts, saved carts, quotes, checkout and order history; server has transactional/idempotent orders, locked stock deductions, separate admin identities, stock audit and fulfillment transitions. Both jar images/full matki logo remain. Home bag continues to account/shop.
+
+Owner supplied admin/support email sisodiyasubscription@gmail.com, WhatsApp +91 8296908984, delivery ₹99. Stock, tax inclusion and PIN coverage remain unanswered. Stock is zero; STORE_LIVE and STORE_TAX_APPROVED remain unset/false. No account receives administration merely for registering the owner email. Owner must create their account and establish identity before the explicit user-ID admin grant.
+
+Gateway cloned under root `.autocow/references/UPI-PaymentGateway` at 242969c61fead71de696cec27780ec3c7ddd700b. Added server-only create-payment adapter, allowlisted HTTPS checkout, raw-body HMAC/amount/currency/exact-ID matching and semantic replay handling. No gateway service exists in this environment. Its persistent SQLite/observers need separate hosting. Merchant creation routes use merchant ID, not a verified credential; protect the service before public production use. No actual payments tested. Pending prepaid stock is retained for reconciliation; do not automatically release it when gateway status is uncertain. Paid cancellations require reviewed refunds.
+
+Verified nine unit/HTTP/API checks and real DB integration: signup/session, saved cart, price tampering, unauthorized admin and anonymous access, live gate, duplicate concurrent checkout, stock exhaustion, signed mismatched payments and replay. Disposable synthetic users/orders/events were removed and stock returned to zero. No real customer data was used. Authentication has no email sender yet; verification/reset remain a launch dependency. Current privacy copy is a development notice, not owner-approved final policy.
+
+Next: verify hosted preview and browser, provide preview link, collect stock/tax/PINs, deploy and harden gateway with owner hosting choice, configure sender and verified admin, complete real payment/refund/delivery rehearsal and business/policy approvals before live sales.
+
 ## Ecommerce branch — 18 October 2026
 
 Active branch: `development-18-10-26`, created at the owner's request. Existing backend has only preview APIs and no database. Reviewed the owner's UPI-PaymentGateway at commit 242969c61fead71de696cec27780ec3c7ddd700b; integration contract, transaction/security requirements and implementation scope are in `docs/ECOMMERCE-IMPLEMENTATION.md`.
