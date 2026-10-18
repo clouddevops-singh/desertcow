@@ -1,5 +1,11 @@
 # Session handoff
 
+## Ecommerce branch — 18 October 2026
+
+Active branch: `development-18-10-26`, created at the owner's request. Existing backend has only preview APIs and no database. Reviewed the owner's UPI-PaymentGateway at commit 242969c61fead71de696cec27780ec3c7ddd700b; integration contract, transaction/security requirements and implementation scope are in `docs/ECOMMERCE-IMPLEMENTATION.md`.
+
+Attempted to provision Neon Postgres plan free_v3 for preview/development only. Vercel requires owner acceptance of integration/provider terms; database creation has NOT completed. The owner has been given the Vercel Neon terms link. Gateway API/checkout URLs, admin/support, real stock, shipping and tax details are also requested. Do not claim accounts, persistence or real payments work yet. Current live deployment is unchanged. Next: after acceptance, retry the same provisioning command, verify one free database, pull secrets without printing values, then implement against the actual database and the supplied gateway contract.
+
 ## Full matki image as logo
 
 The owner requested the entire supplied matki photograph as the website logo image, including jar, cloth, tag and background. They explicitly rejected the extracted cow/wordmark-only interpretation. Header/footer and favicon now use `desertcow-logo.jpg`, copied unchanged from the attachment, with contain sizing. Both terracotta and glass product images remain in their previously agreed sections. Public build includes the JPEG. Source d99c611 is pushed.
