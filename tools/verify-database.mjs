@@ -4,7 +4,7 @@ import { createHmac } from 'node:crypto';
 import { handleStore } from '../backend/store.mjs';
 import { db } from '../backend/db.mjs';
 const base='http://127.0.0.1:4173',email=`test-${randomUUID()}@example.invalid`;
-let user;
+let user,stockChanged=false;
 async function call(path,method='GET',body,cookie='',headers={}){
  const response=await handleStore(new Request(base+path,{method,headers:{Origin:base,'Content-Type':'application/json',Cookie:cookie,...headers},...(body?{body:JSON.stringify(body)}:{})}),path);
  return {response,data:await response.json()};
@@ -27,6 +27,7 @@ try{
  const before=(await db().query("SELECT stock FROM store_products WHERE id='ghee-250'")).rows[0].stock;
  assert.equal(before,0,'This disposable test requires the unopened, zero-stock development store.');
  await db().query("UPDATE store_products SET stock=1 WHERE id='ghee-250'");
+ stockChanged=true;
  const body={items:[{productId:'ghee-250',quantity:1,pricePaise:1}],address:{name:'Synthetic buyer',phone:'9876543210',line1:'Synthetic address only',line2:'',city:'Jaipur',pincode:'302001'},paymentMethod:'cod'},key=randomUUID();
  const [first,duplicate]=await Promise.all([call('/api/store/orders','POST',body,cookie,{'Idempotency-Key':key}),call('/api/store/orders','POST',body,cookie,{'Idempotency-Key':key})]);
  assert.equal(first.response.status,201,JSON.stringify(first.data));assert.equal(duplicate.data.order.id,first.data.order.id);assert.equal(first.data.order.total_paise,69800);
@@ -54,7 +55,7 @@ try{
   await db().query('DELETE FROM store_payment_events WHERE payment_id IN (SELECT a.gateway_payment_id FROM store_payment_attempts a JOIN store_orders o ON a.order_id=o.id WHERE o.user_id=$1)',[user.id]);
   await db().query('DELETE FROM store_payment_attempts WHERE order_id IN (SELECT id FROM store_orders WHERE user_id=$1)',[user.id]);
   await db().query('DELETE FROM store_orders WHERE user_id=$1',[user.id]);
-  await db().query("UPDATE store_products SET stock=0 WHERE id='ghee-250'");
+  if(stockChanged)await db().query("UPDATE store_products SET stock=0 WHERE id='ghee-250'");
   await db().query('DELETE FROM "user" WHERE id=$1',[user.id]);
  }
  await db().end();

@@ -24,11 +24,14 @@ export function addressInput(input) {
   return address;
 }
 export function launchReady() { return process.env.STORE_LIVE === 'true' && process.env.STORE_TAX_APPROVED === 'true' && Boolean(process.env.STORE_PINCODES); }
-async function input(request) {
-  if (!request.headers.get('content-type')?.startsWith('application/json')) fail('Use application/json.',415);
+async function rawBody(request) {
   const reader = request.body?.getReader(); let size = 0; const chunks = [];
   if (reader) while (true) { const {done,value} = await reader.read(); if(done) break; size += value.length; if(size>16384) { await reader.cancel(); fail('Request too large.',413); } chunks.push(value); }
-  try { return JSON.parse(Buffer.concat(chunks).toString()); } catch { fail('Invalid JSON.'); }
+  return Buffer.concat(chunks).toString();
+}
+async function input(request) {
+  if (!request.headers.get('content-type')?.startsWith('application/json')) fail('Use application/json.',415);
+  try { return JSON.parse(await rawBody(request)); } catch(e) { if(e.status)throw e; fail('Invalid JSON.'); }
 }
 async function priced(client, items, lock = false) {
   const {rows} = await client.query(`SELECT * FROM store_products ORDER BY id${lock ? ' FOR UPDATE' : ''}`);
@@ -47,8 +50,7 @@ export function validSignature(raw, signature, secret) {
 }
 async function webhook(request) {
   if (!process.env.UPI_WEBHOOK_SECRET) fail('Payment notifications are not configured.',503);
-  const raw = await request.text();
-  if (Buffer.byteLength(raw)>16384) fail('Request too large.',413);
+  const raw = await rawBody(request);
   if (!validSignature(raw,request.headers.get('x-gateway-signature'),process.env.UPI_WEBHOOK_SECRET)) fail('Invalid signature.',401);
   let event; try { event=JSON.parse(raw); } catch { fail('Invalid notification.'); }
   // Only a signed SUCCESS event for an existing server-created UPI attempt can settle an order.

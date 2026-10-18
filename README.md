@@ -4,7 +4,7 @@ A Rajasthan-rooted ghee storefront and commerce foundation. One planned A2 bilon
 
 ## Run
 
-Install Node 22.16 or newer and run `npm ci`. Pull the linked development environment into `.env.local`, then run `npm start`. Run `npm test` and `npm run build` for checks. Database schema setup is an explicit `npm run db:migrate` operation against the dedicated development database.
+Install Node 24 and run `npm ci`. Pull the linked development environment into `.env.local`, then run `npm start`. Run `npm test` and `npm run build` for checks. Database schema setup is an explicit `npm run db:migrate` operation against the dedicated development database.
 
 The frontend is in `frontend/`, the HTTP/API server in `backend/`, and business/brand/launch documents in `docs/`. The server binds to loopback by default. Set `HOST` and `PORT` through the process environment when needed.
 

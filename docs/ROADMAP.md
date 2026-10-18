@@ -19,6 +19,8 @@ One product range and three sizes; English/Hindi; three cities with explicit PIN
 
 ## Commerce architecture decision
 
+18 October: custom commerce now uses free Neon Postgres and Better Auth on development-18-10-26. Hosted accounts/saved carts and database order/stock/webhook boundaries are verified. Phase 5 remains incomplete until real payment service, sender, admin identity, seller/policies and city PIN mapping are configured. Owner confirmed 100 jars per size, tax-inclusive prices and ₹99 / 3–5 day urban delivery.
+
 Current code is a dependency-free Node HTTP preview. It is deliberately easy to run and inspect. It is not a production order-management system. Before live commerce, choose between a managed commerce platform and a custom service with durable transactional storage. Prefer managed commerce if its INR payments, shipping and batch-traceability requirements fit; custom integration needs explicit maintenance capacity. Do not extend a JSON file into a production inventory database.
 
 ## Launch gate

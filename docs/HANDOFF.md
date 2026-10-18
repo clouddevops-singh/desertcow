@@ -1,5 +1,15 @@
 # Session handoff
 
+## Latest owner inputs and hosted verification — 18 October 2026
+
+100 jars per size were recorded once with an opening-stock audit. Prices include applicable taxes (owner confirmed); delivery ₹99 / 3–5 days in urban Udaipur, Jodhpur and Jaipur only. Exact eligible urban PIN codes remain to be mapped. Admin/support email and phone are recorded below. Owner requires Vercel-only hosting, authorizes driftdrape.com subdomains, and confirms Hostinger manages DNS. Owner is considering alternatives to the Android bank observer; recommended hosted payment-provider webhooks or manual bank verification for a small launch. Do not replace the requested gateway without the owner's selection.
+
+Provisioned one free Neon development database, with account/commerce migrations applied; connected to development/preview only. Hosted preview dpl_Krk3Khtbt8Mg2XDH5LUHMoNVqRDW at https://desertcow-12htiq3dm-potential-98.vercel.app is READY/protected. Hosted signup, session cookie and persistent cart verified with synthetic data, then removed. Nine unit/API checks pass. Both jar images/full matki logo retained. Local visual preview on port 4180 remains running alongside original 4173; browser rendering verified.
+
+Attached desertcow.driftdrape.com to Vercel project; ownership verified but DNS is invalid. Required record: CNAME desertcow → 81bb3e142de95717.vercel-dns-017.com. No apex/email records changed. Certificate is not issued yet. Proposed payments.driftdrape.com awaits an actual gateway service. Current gateway needs durable storage, request/queue-driven jobs and an external bank-credit event to work on Vercel. Its persistent SQLite/WhatsApp/Gmail daemons cannot be copied unchanged into Functions.
+
+Live sales remain off: no approved business/privacy/refund details, final city PIN mapping, verified admin grant, email sender/reset or actual payment service/receiving UPI configuration. Stock is now 100 each (supersedes zero-stock notes below). Do not re-run tools/verify-database.mjs on this initialized inventory; it intentionally requires an empty disposable database. Use an isolated test DB/schema for further transaction tests. The stock initializer will not overwrite stock after orders or a prior initialization. STORE_LIVE remains unset/false. Owner tax approval should be stored as configuration while preserving the live-sales gate.
+
 ## Persistent commerce implementation — 18 October 2026
 
 Branch `development-18-10-26`. Owner accepted Neon terms. Provisioned exactly one `free_v3` resource, `desertcow-development`, connected only to development/preview. Database and auth secrets are ignored environment values, never committed. Better Auth 1.7.10 + pg use the real database. Explicit migrations create account/session/rate-limit tables and commerce tables. `store.html` provides accounts, saved carts, quotes, checkout and order history; server has transactional/idempotent orders, locked stock deductions, separate admin identities, stock audit and fulfillment transitions. Both jar images/full matki logo remain. Home bag continues to account/shop.

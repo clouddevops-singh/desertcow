@@ -1,5 +1,9 @@
 # DesertCow: agreed project brief
 
+## Commerce inputs — 18 October 2026
+
+Opening inventory: 100 jars per size. Listed prices include applicable taxes. Delivery ₹99, 3–5 days, urban Udaipur/Jodhpur/Jaipur only, no rural areas. Exact PIN list remains unresolved. Admin/support: sisodiyasubscription@gmail.com; WhatsApp +91 8296908984. driftdrape.com is managed at Hostinger and authorized for shop/payment subdomains. Vercel-only/free hosting is requested; gateway verification method is still being chosen.
+
 ## Current approved direction — version 0.4.0
 
 The owner clarified that BOTH images are required: the supplied terracotta Rajasthan jar and the rounded glass reference with DesertCow replacing Native Milk. Keep them together: terracotta hero/story; reference glass shop/bag; both in packaging. This supersedes all earlier exclusive/single-image directions. Neither is a confirmed material-specific SKU.

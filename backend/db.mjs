@@ -4,7 +4,9 @@ let instance;
 export function db() {
   if (!process.env.DATABASE_URL) throw new Error('Database is not configured.');
   if (!instance) {
-    instance = new pg.Pool({ connectionString: process.env.DATABASE_URL, max: 5, connectionTimeoutMillis: 10000, idleTimeoutMillis: 5000 });
+    const connection=new URL(process.env.DATABASE_URL);
+    connection.searchParams.set('sslmode','verify-full');
+    instance = new pg.Pool({ connectionString: connection.href, max: 5, connectionTimeoutMillis: 10000, idleTimeoutMillis: 5000 });
     if (process.env.VERCEL) attachDatabasePool(instance);
   }
   return instance;
