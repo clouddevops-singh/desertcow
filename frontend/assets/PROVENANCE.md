@@ -15,3 +15,7 @@
 It is a packaging concept, not an actual product, farm, manufacturing or quality-evidence photograph. The storefront discloses this. Final artwork rights, wordmark consistency and production imagery must be reviewed before commercial use. The geometric `mark.svg` is an original code-drawn UI motif and remains a preliminary mark.
 
 `desertcow-glass.png` is an original generated alternative packaging concept, using the owner-supplied rounded glass jar reference for general shape/material inspiration. The competitor name/logo and its source/claim text are not used. The owner requested this supporting concept for visual diversity while retaining terracotta as the primary direction. It does not establish an additional sellable SKU or actual production packaging.
+
+## Isolated full branding branch — 19 October 2026
+
+The owner explicitly selected exec-faa9bf50-7cea-4b9e-9591-c2124b1deb25.png, copied unchanged as desertcow-brand-logo-gold.png. This is the first gold/shaded enhancement, distinct from the flatter restored logo used in the earlier page preview. The isolated codex/branding-preview-19-10-26 branch applies this exact attachment and enhanced matki/glass images across home, shop, bag, footer and favicon. Production remains on its previous deployment.
