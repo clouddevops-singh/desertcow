@@ -1,5 +1,9 @@
 # Session handoff
 
+## Matching glass-jar identity — 19 October 2026
+
+Owner requested matching logo on glass in development only. New asset frontend/assets/desertcow-glass-matching-logo.png uses the selected cow/sun/dunes/fort logo and serif wordmark, replacing the simplified icon. Original glass and matki retained. Development home/shop/bag/comparison references updated. Built-in imagegen edit, prompt/provenance in docs/IMAGE-ENHANCEMENT.md. Local browser confirms both large packaging panels and legible matching glass mark; build passed. Deploy this branch as preview and reassign dev-desertcow alias; keep production unchanged.
+
 ## Public development preview — 19 October 2026
 
 Owner explicitly approved public preview access. Vercel project desertcow ssoProtection is now null; this shared setting opens the project's preview URLs. https://dev-desertcow.driftdrape.com/ and /store.html verified anonymously with HTTP 200, without Vercel login. Anonymous /api/store/me and /api/store/admin/orders return 401. Store configuration still reports liveOrders=false and paymentConfigured=false. No redeployment or application code changes required; source remains 1fefdaf. Slack design-review dashboard updated. Next action: owner reviews the public branding preview; continue branding work in codex/branding-preview-19-10-26. Earlier protection notes below are historical.
