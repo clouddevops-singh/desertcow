@@ -1,7 +1,14 @@
 import assert from 'node:assert/strict';
 import { appendFileSync } from 'node:fs';
 
-const base = new URL(process.env.DEPLOYMENT_URL);
+const branches = JSON.parse(process.env.DEPLOYMENT_BRANCHES || '[]').map(branch => branch.name);
+const domain = branches.includes('main') ? 'desertcow.driftdrape.com'
+  : branches.includes('codex/branding-preview-19-10-26') ? 'dev-desertcow.driftdrape.com' : null;
+if (!domain && !process.env.DEPLOYMENT_URL) {
+  console.log('Isolated branch: no fixed domain configured for this smoke check.');
+  process.exit(0);
+}
+const base = new URL(process.env.DEPLOYMENT_URL || `https://${domain}`);
 assert.equal(base.protocol, 'https:');
 assert.ok(base.hostname.endsWith('.vercel.app') || ['desertcow.driftdrape.com', 'dev-desertcow.driftdrape.com'].includes(base.hostname), 'Unexpected deployment host');
 const get = async path => {
