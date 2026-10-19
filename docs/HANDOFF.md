@@ -1,5 +1,9 @@
 # Session handoff
 
+## Separate full-site comparison branch — 19 October 2026
+
+Owner requested a separate branch/deployment applying their exact gold logo across the FULL website. Created codex/branding-preview-19-10-26 in isolated worktree A:/Automation/Desert-cow/.autocow/worktrees/desertcow-branding, source 07b72ea. Preview READY at https://desertcow-raa5wcbp5-potential-98.vercel.app (deployment dpl_8sEU8JBEnHguECH3ijhdUDtjYJYT). Home/shop/footer/favicon/bag use exact selected gold-logo asset and enhanced matki+glass. Comparison banner links to current live site. Eleven checks and build pass; authenticated hosted HTML verified. Production remains https://desertcow.driftdrape.com with its prior design. This canonical checkout stays on development-18-10-26; only this handoff pointer changes here. Original unrelated ROADMAP edit excluded. Use the isolated worktree/branch for follow-up full-branding edits. Local branch preview on port 4181, original on 4180.
+
 ## New logo and image-enhancement preview — 19 October 2026
 
 Published and verified: https://desertcow.driftdrape.com/branding-preview.html, source 8a4ef56, deployment dpl_6nCQ5859BLQFd9rYcNMiDJxZHyuF. Public page and all three enhanced assets return 200; original homepage logo reference preserved. Browser checked logo contrast/transparency and both image loads; screenshot root .autocow/enhanced-branding-preview.png. Build and 11 checks pass. Asset dimensions/provenance/prompts documented. No payment or production data settings changed. The unrelated existing ROADMAP edit remains untouched.
