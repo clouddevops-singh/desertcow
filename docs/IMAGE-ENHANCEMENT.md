@@ -20,4 +20,6 @@ Faithful restoration of the supplied DesertCow terracotta matki concept. Preserv
 
 ## Verification
 
+Final native dimensions: logo 1536×1024 (alpha PNG), matki 1536×1024, glass 1313×1198 (alpha PNG). These are clarity/edge/contrast edits; the glass output is not advertised as a larger-resolution upscale. Browser confirmed all preview image references loaded. The original black-background logo and all previous product assets remain intact.
+
 Inputs were inspected before edits. Generated outputs were inspected in the image tool and the logo alpha channel checked; outside pixels are transparent. Browser review on an ivory background checks wordmark readability and both packaging images. These are raster assets, not a claim of vector quality or guaranteed larger native pixel dimensions. Small image details may differ under generative enhancement; originals remain available for comparison.

@@ -2,6 +2,8 @@
 
 ## New logo and image-enhancement preview — 19 October 2026
 
+Published and verified: https://desertcow.driftdrape.com/branding-preview.html, source 8a4ef56, deployment dpl_6nCQ5859BLQFd9rYcNMiDJxZHyuF. Public page and all three enhanced assets return 200; original homepage logo reference preserved. Browser checked logo contrast/transparency and both image loads; screenshot root .autocow/enhanced-branding-preview.png. Build and 11 checks pass. Asset dimensions/provenance/prompts documented. No payment or production data settings changed. The unrelated existing ROADMAP edit remains untouched.
+
 Owner supplied a separate cow/sun/fort wordmark and requested one preview using it with BOTH matki and glass images, enhancing quality where useful. Added non-destructive enhanced logo (transparent PNG), matki and glass assets plus original logo attachment. branding-preview.html / .js / .css show the proposed identity with both enhanced packaging visuals. Existing live homepage/store image/logo references remain unchanged. Built-in imagegen used; provenance and normalized prompts in docs/IMAGE-ENHANCEMENT.md. Logo transparency and ivory-background readability inspected. Do not promote the new logo to main pages until owner selects it; no extra permission needed to finish/publish this requested preview.
 
 ## Both packaging formats in shopping — 19 October 2026
