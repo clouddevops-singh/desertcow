@@ -1,5 +1,9 @@
 # Session handoff
 
+## Public development preview — 19 October 2026
+
+Owner explicitly approved public preview access. Vercel project desertcow ssoProtection is now null; this shared setting opens the project's preview URLs. https://dev-desertcow.driftdrape.com/ and /store.html verified anonymously with HTTP 200, without Vercel login. Anonymous /api/store/me and /api/store/admin/orders return 401. Store configuration still reports liveOrders=false and paymentConfigured=false. No redeployment or application code changes required; source remains 1fefdaf. Slack design-review dashboard updated. Next action: owner reviews the public branding preview; continue branding work in codex/branding-preview-19-10-26. Earlier protection notes below are historical.
+
 ## Full-size packaging panels and visual updates — 19 October 2026
 
 Latest READY preview: dpl_2LD8FcTYFXvr3cjZ2FnkbEZS2qjv, source 1fefdaf, https://desertcow-gk63umozr-potential-98.vercel.app. dev-desertcow.driftdrape.com DNS verified after the five-minute interval and alias explicitly assigned to this deployment. TLS succeeds; unauthenticated requests redirect to Vercel sign-in because preview protection remains on. Authenticated curl verifies liveOrders=false/paymentConfigured=false. Production remains unchanged. Home desktop panels measured ~575×384 px each and complete matki scene is visible; build passed. Preview uses existing development DB and no migrations/settings changes. Future preview deployments need explicit alias reassignment because automatic Git deployment is not connected.
