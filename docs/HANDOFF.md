@@ -133,3 +133,5 @@ Expanded `docs/ROADMAP.md` into a full product launch plan covering customer dis
 - Seller/business details, supplier/process evidence, actual package specification, report coverage, approved label/policies, eligible delivery PIN codes and production payment/refund path remain launch dependencies.
 - Owner should set the launch window/budget, then start the discovery survey and collect the operational evidence listed under “Immediate next actions” in `docs/ROADMAP.md`.
 - Keep live orders and payment collection disabled until the roadmap's launch gate is approved.
+
+Development image panel update: isolated branding worktree now has full-width uncropped paired images, deployed to https://dev-desertcow.driftdrape.com (Vercel preview sign-in protection retained). Domain DNS and HTTPS verified and alias assigned. Slack visual dashboard/update preferences are in docs/SLACK-UPDATES.md. Canonical site's visuals remain unchanged; use the isolated branch for further review changes.
