@@ -2,6 +2,8 @@
 
 ## Both packaging formats in shopping — 19 October 2026
 
+Verified 11 existing checks and build. Browser confirmed paired images for 250 ml, 500 ml and 1 litre; local evidence root .autocow/shop-both-packaging.png. Local server restored on port 4180 and left running. Source 4a36dec pushed on development-18-10-26 and deployed READY to production dpl_FMk7tMLXRKsKT6myT8xTKfEUZbDQ, https://desertcow.driftdrape.com. No payment/stock settings changed. An unrelated pre-existing docs/ROADMAP.md edit was left unstaged and untouched.
+
 Owner explicitly confirmed two packaging kinds and asked to show both throughout shopping. Added paired terracotta/glass visuals to every home/store size card, both bag thumbnails, and a large two-column comparison on store.html. Existing hero, story, full matki-photo logo and home comparison remain. No generated/replacement images, material-specific price, stock split or selectable SKU were introduced. Concept-image labeling remains honest. Checks and deployment verification follow.
 
 ## Public customer login — 18 October 2026
