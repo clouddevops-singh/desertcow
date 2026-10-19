@@ -1,5 +1,11 @@
 # Visual asset provenance
 
+## 19 October 2026 — enhanced preview assets
+
+`desertcow-brand-logo-original.jpg` is the owner's new cow/sun/fort/dunes wordmark attachment, copied unchanged. `desertcow-brand-logo-enhanced.png` is an AI-restored, transparent-background derivative with improved contrast for ivory backgrounds. Typography reads Desert Cow / BILONA GHEE / PURE GOODNESS FROM RAJASTHAN. It is a raster restoration, not print-ready vector artwork.
+
+`desertcow-matki-enhanced.png` and `desertcow-glass-enhanced.png` are non-destructive built-in imagegen enhancement edits of the existing approved matki and glass images. Preserve both originals. The enhanced files are used only by branding-preview.html and branding-preview.js, pending owner visual review; the main homepage/store still use the previous assets and matki-photo logo. They remain packaging concepts. Prompts, preservation constraints and verification are recorded in docs/IMAGE-ENHANCEMENT.md.
+
 `desertcow-logo.jpg` is the full owner-supplied matki photograph, copied unchanged from the attachment. The owner explicitly requested the entire image as the header/footer logo image, including jar and background; do not replace it with extracted line art. It remains packaging concept imagery.
 
 `desertcow-reference.png` is the current website asset: an edited/reconstructed cutout of the owner-selected glass-jar screenshot, with Native Milk replaced by DesertCow and screenshot UI removed. It closely follows the supplied form and direct-print treatment. Unverified Gir/source assertions and fixed volume text are omitted. It is a concept, not actual product photography. All earlier images below are superseded and no longer rendered on the website.

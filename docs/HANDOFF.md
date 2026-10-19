@@ -1,5 +1,9 @@
 # Session handoff
 
+## New logo and image-enhancement preview — 19 October 2026
+
+Owner supplied a separate cow/sun/fort wordmark and requested one preview using it with BOTH matki and glass images, enhancing quality where useful. Added non-destructive enhanced logo (transparent PNG), matki and glass assets plus original logo attachment. branding-preview.html / .js / .css show the proposed identity with both enhanced packaging visuals. Existing live homepage/store image/logo references remain unchanged. Built-in imagegen used; provenance and normalized prompts in docs/IMAGE-ENHANCEMENT.md. Logo transparency and ivory-background readability inspected. Do not promote the new logo to main pages until owner selects it; no extra permission needed to finish/publish this requested preview.
+
 ## Both packaging formats in shopping — 19 October 2026
 
 Verified 11 existing checks and build. Browser confirmed paired images for 250 ml, 500 ml and 1 litre; local evidence root .autocow/shop-both-packaging.png. Local server restored on port 4180 and left running. Source 4a36dec pushed on development-18-10-26 and deployed READY to production dpl_FMk7tMLXRKsKT6myT8xTKfEUZbDQ, https://desertcow.driftdrape.com. No payment/stock settings changed. An unrelated pre-existing docs/ROADMAP.md edit was left unstaged and untouched.
