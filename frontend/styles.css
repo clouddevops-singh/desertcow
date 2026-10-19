@@ -33,3 +33,4 @@
 .packaging-grid figure:first-child img{object-fit:contain;aspect-ratio:3/2;padding:0;background:#f1e6d2}
 .packaging-grid figure:nth-child(2) img{padding:0;object-fit:contain;aspect-ratio:3/2}
 @media(max-width:760px){.product-image.packaging-pair{grid-template-columns:1fr}.product-image.packaging-pair img,.product-image.packaging-pair figure:nth-child(2) img{height:auto;aspect-ratio:3/2}.product>h3,.product>.product-kicker,.product>.product-description,.product>.product-bottom{margin-left:18px;margin-right:18px}}
+.product-image.packaging-pair .product-size{left:auto;width:max-content;max-width:calc(100% - 24px);border-radius:4px}
