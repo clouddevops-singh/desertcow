@@ -1,5 +1,11 @@
 # Session handoff
 
+## Full-size packaging panels and visual updates — 19 October 2026
+
+Owner found paired jars too small/cropped and asked each image to fill its panel. Home collection now uses one wide card per size with two edge-to-edge packaging panels. Shop cards likewise use full-width paired panels above product details; mobile stacks full-width images. Removed image padding and preserved full 3:2 matki scene using contain fit rather than the previous square crop. Same treatment applies to comparison galleries. Enhanced source images retained, no extra generative edits. Work remains isolated to codex/branding-preview-19-10-26.
+
+Owner requested attractive, organized Slack updates with a dashboard-style presentation, not dense summaries. Use clear headings/status indicators, separate visual changes/verification/next actions, review links and visual evidence where possible. Never include financial or credential details. Owner reports adding dev-desertcow CNAME; verify/alias after propagation, don't assume HTTPS is ready.
+
 ## Isolated full-site branding deployment — 19 October 2026
 
 READY preview: https://desertcow-raa5wcbp5-potential-98.vercel.app, deployment dpl_8sEU8JBEnHguECH3ijhdUDtjYJYT, source 07b72ea. Verified through Vercel authenticated curl: homepage/store contain comparison banner and selected logo/enhanced images. Live production still has original matki-photo logo and no branch banner. Eleven checks/build pass; local homepage visually checked, screenshot root .autocow/full-branding-branch-preview.png. Local branch server on port 4181, original local site still on 4180. Preview may require owner Vercel sign-in. No paid settings or production changes.
