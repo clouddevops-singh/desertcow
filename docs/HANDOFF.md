@@ -2,6 +2,10 @@
 
 ## Full-size packaging panels and visual updates — 19 October 2026
 
+Latest READY preview: dpl_2LD8FcTYFXvr3cjZ2FnkbEZS2qjv, source 1fefdaf, https://desertcow-gk63umozr-potential-98.vercel.app. dev-desertcow.driftdrape.com DNS verified after the five-minute interval and alias explicitly assigned to this deployment. TLS succeeds; unauthenticated requests redirect to Vercel sign-in because preview protection remains on. Authenticated curl verifies liveOrders=false/paymentConfigured=false. Production remains unchanged. Home desktop panels measured ~575×384 px each and complete matki scene is visible; build passed. Preview uses existing development DB and no migrations/settings changes. Future preview deployments need explicit alias reassignment because automatic Git deployment is not connected.
+
+Created and posted a formatted Slack design-review dashboard (canvas F0CAANB2UAD) and a structured visual channel post. Owner's ongoing formatting preference and links are in docs/SLACK-UPDATES.md.
+
 Owner found paired jars too small/cropped and asked each image to fill its panel. Home collection now uses one wide card per size with two edge-to-edge packaging panels. Shop cards likewise use full-width paired panels above product details; mobile stacks full-width images. Removed image padding and preserved full 3:2 matki scene using contain fit rather than the previous square crop. Same treatment applies to comparison galleries. Enhanced source images retained, no extra generative edits. Work remains isolated to codex/branding-preview-19-10-26.
 
 Owner requested attractive, organized Slack updates with a dashboard-style presentation, not dense summaries. Use clear headings/status indicators, separate visual changes/verification/next actions, review links and visual evidence where possible. Never include financial or credential details. Owner reports adding dev-desertcow CNAME; verify/alias after propagation, don't assume HTTPS is ready.
