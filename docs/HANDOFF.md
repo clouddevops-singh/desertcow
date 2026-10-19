@@ -1,5 +1,9 @@
 # Session handoff
 
+## GitHub delivery automation — 19 October 2026
+
+Owner requested GitHub-triggered dev/main deployments and no direct local Vercel deploys. Existing Vercel project connected to clouddevops-singh/desertcow, productionBranch=main. Development custom domain remains mapped to codex/branding-preview-19-10-26. Added GitHub tests/build and deployment-status smoke workflow with commit metadata. Vercel builds run tests before static build. No deployment credentials added to GitHub. Existing Slack GitHub bot invited to private #desertcow with explicit owner approval; GitHub-for-Slack installed for all personal repositories per owner's expanded authorization, DesertCow channel subscription confirmed. See docs/DEPLOYMENT-PIPELINE.md. Main pipeline prepared from existing live source 8a4ef56; development branding stays separate. Local tests: 11 pass on both baselines. Verify actual Git-triggered builds, domain source metadata and Slack cards after pushes.
+
 ## New logo and image-enhancement preview — 19 October 2026
 
 Owner supplied a separate cow/sun/fort wordmark and requested one preview using it with BOTH matki and glass images, enhancing quality where useful. Added non-destructive enhanced logo (transparent PNG), matki and glass assets plus original logo attachment. branding-preview.html / .js / .css show the proposed identity with both enhanced packaging visuals. Existing live homepage/store image/logo references remain unchanged. Built-in imagegen used; provenance and normalized prompts in docs/IMAGE-ENHANCEMENT.md. Logo transparency and ivory-background readability inspected. Do not promote the new logo to main pages until owner selects it; no extra permission needed to finish/publish this requested preview.
