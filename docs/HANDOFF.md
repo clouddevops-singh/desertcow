@@ -1,5 +1,9 @@
 # Session handoff
 
+## Both packaging formats in shopping — 19 October 2026
+
+Owner explicitly confirmed two packaging kinds and asked to show both throughout shopping. Added paired terracotta/glass visuals to every home/store size card, both bag thumbnails, and a large two-column comparison on store.html. Existing hero, story, full matki-photo logo and home comparison remain. No generated/replacement images, material-specific price, stock split or selectable SKU were introduced. Concept-image labeling remains honest. Checks and deployment verification follow.
+
 ## Public customer login — 18 October 2026
 
 LIVE and verified: deployment dpl_HTBkvVqiQtS3EF9G9NWfTjKob6Ab, source 2a733aa, custom domain https://desertcow.driftdrape.com. Homepage has Login / Sign up → /store.html#account. Public home/account/config/session endpoints return 200 without Vercel login. Signup, authenticated customer session and logout verified on the custom domain with a disposable synthetic account, then removed. Browser opened the live account form. Production checkout remains disabled; paymentConfigured=false. Code remains on development-18-10-26 as requested, not merged into main. Further development tests must use development DB, never public customer data.
@@ -95,3 +99,25 @@ Business identity/registration information, support and WhatsApp contact, suppli
 Packaging update: the owner additionally requested the rounded glass-jar reference for diversity. An original DesertCow glass concept now appears in the story section and a bilingual terracotta/glass comparison section. The hero and shop retain terracotta; no new product SKU or size-to-material mapping was added. Evidence: `docs/preview-packaging.png`. Latest source version is 0.2.0.
 
 Review the storefront and brand concept with the owner; collect physical jar dimensions and supplier evidence. Select the live-commerce platform and hosting path after checking operational requirements. Do not enable live ordering by simply changing preview text or adding a fake payment button.
+
+# Launch roadmap update — 19 October 2026
+
+Expanded `docs/ROADMAP.md` into a full product launch plan covering customer discovery and surveys, substantiating product claims, brand and packaging approval, unit economics, inventory and delivery operations, readiness work for the existing website, launch marketing, rehearsal, soft launch and post-launch measurement.
+
+## Completed
+
+- Used the current project brief and deployment handoff as the planning baseline. The website and customer account flow exist; public ordering and payment collection remain disabled.
+- Added sequencing, outputs, decision gates, a survey starter, suggested research methods with limitations, a go/no-go checklist and immediate owner actions.
+- Kept the stated product, price, stock, shipping and three-city inputs clearly identified as owner-provided planning facts, and preserved the restriction against unsupported claims or concept imagery presented as actual product photography.
+
+## Verification
+
+- Reviewed `docs/BRIEF.md`, the prior `docs/ROADMAP.md`, `docs/HANDOFF.md`, `docs/BRAND.md` and `docs/LAUNCH-INPUTS.md` before editing.
+- Documentation-only change; no application tests were run.
+
+## Blockers and next action
+
+- Launch date, budget and named workstream owners are not set.
+- Seller/business details, supplier/process evidence, actual package specification, report coverage, approved label/policies, eligible delivery PIN codes and production payment/refund path remain launch dependencies.
+- Owner should set the launch window/budget, then start the discovery survey and collect the operational evidence listed under “Immediate next actions” in `docs/ROADMAP.md`.
+- Keep live orders and payment collection disabled until the roadmap's launch gate is approved.

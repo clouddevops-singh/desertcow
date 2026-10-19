@@ -1,5 +1,9 @@
 # DesertCow: agreed project brief
 
+## Packaging update — 19 October 2026
+
+Owner confirmed two packaging kinds: terracotta matki and rounded glass jar. Show BOTH in the shopping experience, not only glass. Size cards on home and account/shop, the bag thumbnails and the shop packaging comparison now use the existing two approved assets. Both images remain concept visuals; do not imply a final size/material SKU, packaging-specific price or inventory allocation until supplied. This supersedes earlier shop/bag-glass-only placement notes.
+
 ## Commerce inputs — 18 October 2026
 
 Payment owner details: receiving bank HDFC; payee/account holder Bhupendra Singh Sisodiya; receiving UPI 8296908984-3@ybl. These are owner-provided configuration inputs, not a verified match to the bank account. Android PhonePe/direct bank alerts chosen for initial own-gateway work.
