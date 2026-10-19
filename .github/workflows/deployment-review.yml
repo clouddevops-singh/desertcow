@@ -1,0 +1,23 @@
+name: Review deployed DesertCow
+on:
+  deployment_status:
+permissions:
+  contents: read
+jobs:
+  public-smoke:
+    if: github.event.deployment_status.state == 'success' && github.event.deployment.creator.login == 'vercel[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Use trusted default-branch code, never execute a deployment's arbitrary ref.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Verify public deployment and record review link
+        env:
+          DEPLOYMENT_URL: ${{ github.event.deployment_status.environment_url }}
+          EXPECTED_COMMIT: ${{ github.event.deployment.sha }}
+        run: node tools/verify-deployment.mjs

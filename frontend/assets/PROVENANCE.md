@@ -21,3 +21,5 @@ It is a packaging concept, not an actual product, farm, manufacturing or quality
 The owner explicitly selected exec-faa9bf50-7cea-4b9e-9591-c2124b1deb25.png, copied unchanged as desertcow-brand-logo-gold.png. This is the first gold/shaded enhancement, distinct from the flatter restored logo used in the earlier page preview. The isolated codex/branding-preview-19-10-26 branch applies this exact attachment and enhanced matki/glass images across home, shop, bag, footer and favicon. Production remains on its previous deployment.
 
 `desertcow-glass-matching-logo.png`: owner-authorized built-in imagegen edit of enhanced glass with the selected gold logo as reference, 19 October 2026. Used throughout the isolated development branding preview. Original jar retained; concept imagery, not actual photography. See docs/IMAGE-ENHANCEMENT.md.
+
+Latest owner logo: desertcow-brand-logo-ivory.png restored from the 19 October phone screenshot with built-in imagegen; phone UI excluded, transparent alpha. Matching glass image now uses this ivory cow identity. Development only; previous gold identity retained. Prompt in docs/IMAGE-ENHANCEMENT.md.

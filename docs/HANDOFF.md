@@ -1,5 +1,9 @@
 # Session handoff
 
+## GitHub delivery automation — 19 October 2026
+
+Owner requested GitHub-triggered dev/main deployments and no direct local Vercel deploys. Existing Vercel project connected to clouddevops-singh/desertcow, productionBranch=main. Development custom domain remains mapped to codex/branding-preview-19-10-26. Added GitHub tests/build and deployment-status smoke workflow with commit metadata. Vercel builds run tests before static build. No deployment credentials added to GitHub. Existing Slack GitHub bot invited to private #desertcow with explicit owner approval; GitHub-for-Slack installed for all personal repositories per owner's expanded authorization, DesertCow channel subscription confirmed. See docs/DEPLOYMENT-PIPELINE.md. Main pipeline prepared from existing live source 8a4ef56; development branding stays separate. Local tests: 11 pass on both baselines. Verify actual Git-triggered builds, domain source metadata and Slack cards after pushes.
+
 ## Matching glass-jar identity — 19 October 2026
 
 Owner requested matching logo on glass in development only. New asset frontend/assets/desertcow-glass-matching-logo.png uses the selected cow/sun/dunes/fort logo and serif wordmark, replacing the simplified icon. Original glass and matki retained. Development home/shop/bag/comparison references updated. Built-in imagegen edit, prompt/provenance in docs/IMAGE-ENHANCEMENT.md. Local browser confirms both large packaging panels and legible matching glass mark; build passed. Deploy this branch as preview and reassign dev-desertcow alias; keep production unchanged.
