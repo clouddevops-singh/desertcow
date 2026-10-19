@@ -137,3 +137,5 @@ Expanded `docs/ROADMAP.md` into a full product launch plan covering customer dis
 - Seller/business details, supplier/process evidence, actual package specification, report coverage, approved label/policies, eligible delivery PIN codes and production payment/refund path remain launch dependencies.
 - Owner should set the launch window/budget, then start the discovery survey and collect the operational evidence listed under “Immediate next actions” in `docs/ROADMAP.md`.
 - Keep live orders and payment collection disabled until the roadmap's launch gate is approved.
+
+Development domain: dev-desertcow.driftdrape.com attached to project with gitBranch codex/branding-preview-19-10-26. Owner will manually add Hostinger CNAME dev-desertcow -> 81bb3e142de95717.vercel-dns-017.com. DNS/certificate pending; alias creation must be retried and verified after propagation. Existing production domain unchanged.
